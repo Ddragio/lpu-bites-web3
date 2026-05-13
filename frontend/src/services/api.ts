@@ -54,7 +54,7 @@ export const analyzeHygiene = async (files: File[]): Promise<any> => {
   const formData = new FormData();
   files.forEach(file => formData.append('photos', file));
 
-  const response = await fetch('http://localhost:5000/api/hygiene/analyze', {
+  const response = await fetch(`${API_BASE}/hygiene/analyze`, {
     method: 'POST',
     body: formData
   });
