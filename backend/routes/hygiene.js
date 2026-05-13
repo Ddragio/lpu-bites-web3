@@ -5,7 +5,7 @@ const fs = require('fs');
 
 const upload = multer({ dest: 'uploads/' });
 
-const GEMINI_API_KEY = 'AIzaSyA2E_e7GlbOWIwYPIbKd8yjuwJGULvLgWM';
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`;
 
 router.post('/analyze', upload.array('photos', 15), async (req, res) => {
