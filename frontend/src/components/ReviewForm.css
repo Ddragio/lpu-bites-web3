@@ -1,0 +1,83 @@
+.review-form {
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+.rf-title {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.rf-recommend {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+.rf-rec-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.rf-rec-buttons {
+  display: flex;
+  gap: var(--space-sm);
+}
+.rf-rec-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+.rf-rec-btn:hover {
+  border-color: var(--border-light);
+}
+.rf-rec-btn.active.yes {
+  background: rgba(0, 229, 176, 0.15);
+  border-color: var(--accent-mint);
+  color: var(--accent-mint);
+}
+.rf-rec-btn.active.no {
+  background: rgba(255, 68, 68, 0.15);
+  border-color: var(--score-red);
+  color: var(--score-red);
+}
+.rf-params {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.rf-param {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+.rf-param-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+.rf-stars {
+  display: flex;
+  gap: 4px;
+}
+.rf-star {
+  font-size: 1.3rem;
+  color: var(--bg-elevated);
+  transition: all var(--transition-fast);
+  padding: 2px;
+}
+.rf-star.filled {
+  color: var(--score-yellow);
+  text-shadow: 0 0 8px rgba(255, 214, 0, 0.3);
+}
+.rf-star:hover {
+  transform: scale(1.2);
+}
+.rf-textarea {
+  resize: vertical;
+  min-height: 80px;
+}

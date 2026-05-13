@@ -1,0 +1,111 @@
+.auth-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 50% 30%, rgba(255, 107, 43, 0.06), transparent 60%), var(--bg-primary);
+}
+.auth-container {
+  width: 100%;
+  max-width: 420px;
+  padding: var(--space-2xl);
+}
+.auth-brand {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+.auth-logo {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: var(--space-sm);
+}
+.auth-title {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+.auth-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+.auth-tabs {
+  margin-bottom: var(--space-xl);
+  width: 100%;
+}
+.auth-tabs .tab {
+  flex: 1;
+  text-align: center;
+}
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.auth-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.auth-roles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-sm);
+}
+.auth-role-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 8px;
+  border-radius: var(--radius-md);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.75rem;
+  transition: all var(--transition-fast);
+}
+.auth-role-btn:hover {
+  border-color: var(--border-light);
+}
+.auth-role-btn.active {
+  border-color: var(--accent-saffron);
+  background: var(--accent-saffron-glow);
+  color: var(--accent-saffron);
+}
+.auth-note {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  background: var(--bg-secondary);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+}
+.auth-error {
+  color: var(--score-red);
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: var(--space-sm);
+  background: var(--score-red-bg);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+.auth-footer-text {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: var(--space-lg);
+}
+.auth-switch {
+  color: var(--accent-saffron);
+  font-weight: 600;
+}
+.auth-switch:hover {
+  text-decoration: underline;
+}
